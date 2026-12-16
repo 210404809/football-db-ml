@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="1110" viewBox="0 0 1620 1110" font-family="Inter, DejaVu Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker><marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5597"/></marker><marker id="mgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3B7D3B"/></marker><marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B5651D"/></marker></defs>
+<rect width="1620" height="1110" fill="white"/>
+<text x="810.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#111">Sistem mimarisi: Futbol Maç Sonucu Tahmini</text>
+<text x="810.0" y="56" text-anchor="middle" font-size="13" fill="#555">Tek makine · Docker Compose ile 3 konteyner · ① → ⑦ veri akışı sırası</text>
+<rect x="300" y="74" width="930" height="82" rx="12" fill="white" stroke="#999" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="314" y="96" font-size="13" fill="#222" stroke="white" stroke-width="5" paint-order="stroke"><tspan font-weight='700'>İstemciler</tspan></text>
+<rect x="450" y="92" width="280" height="52" rx="8" fill="#EEF2F7" stroke="#444" stroke-width="1.3"/>
+<text x="590.0" y="114.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Web tarayıcısı</text>
+<text x="590.0" y="132.5" text-anchor="middle" font-size="11.5" fill="#333">localhost:8501</text>
+<rect x="910" y="92" width="280" height="52" rx="8" fill="#EEF2F7" stroke="#444" stroke-width="1.3"/>
+<text x="1050.0" y="114.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Swagger / Postman / curl</text>
+<text x="1050.0" y="132.5" text-anchor="middle" font-size="11.5" fill="#333">localhost:8000/docs</text>
+<path d="M30,310 h73.60000000000001 l8,-10 h148.4 v82 h-230 z" fill="#F6F6F6" stroke="#444" stroke-width="1.3"/>
+<rect x="30" y="304" width="230" height="78" rx="8" fill="none" stroke="none" stroke-width="1.3"/>
+<text x="145.0" y="332.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Kaggle veri seti</text>
+<text x="145.0" y="350.0" text-anchor="middle" font-size="11.5" fill="#333">European Soccer Database</text>
+<text x="145.0" y="365.0" text-anchor="middle" font-size="11.5" fill="#333">data/database.sqlite (298 MB)</text>
+<rect x="290" y="178" width="1300" height="900" rx="12" fill="white" stroke="#2F5597" stroke-width="1.6"/>
+<text x="304" y="200" font-size="13" fill="#222" stroke="white" stroke-width="5" paint-order="stroke"><tspan font-weight='700'>Docker Compose: tek makine</tspan> (Windows 11 + Docker Desktop / WSL 2)</text>
+<rect x="320" y="220" width="480" height="320" rx="12" fill="#F3F6FB" stroke="#9DB2D6" stroke-width="1.6"/>
+<text x="334" y="242" font-size="13" fill="#222" stroke="#F3F6FB" stroke-width="5" paint-order="stroke"><tspan font-weight='700'>app</tspan> konteyneri · Python 3.14</text>
+<rect x="350" y="258" width="420" height="62" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="560.0" y="278.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Streamlit arayüzü  :8501</text>
+<text x="560.0" y="296.0" text-anchor="middle" font-size="11.5" fill="#333">metrikler, test maçları, tahmin formu</text>
+<text x="560.0" y="311.0" text-anchor="middle" font-size="11.5" fill="#333">metrik ve maçları SQL ile okur</text>
+<rect x="350" y="352" width="200" height="62" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="450.0" y="379.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">load_data.py</text>
+<text x="450.0" y="397.5" text-anchor="middle" font-size="11.5" fill="#333">SQLite → PostgreSQL</text>
+<rect x="580" y="352" width="190" height="62" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="675.0" y="372.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">train.py</text>
+<text x="675.0" y="390.0" text-anchor="middle" font-size="11.5" fill="#333">scikit-learn</text>
+<text x="675.0" y="405.0" text-anchor="middle" font-size="11.5" fill="#333">LR · LR-balanced · RF</text>
+<rect x="350" y="450" width="200" height="62" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="450.0" y="470.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">benchmark.py</text>
+<text x="450.0" y="488.0" text-anchor="middle" font-size="11.5" fill="#333">ilişkisel ve JSONB</text>
+<text x="450.0" y="503.0" text-anchor="middle" font-size="11.5" fill="#333">karşılaştırması</text>
+<rect x="840" y="220" width="400" height="320" rx="12" fill="#FDF5EC" stroke="#E0B07A" stroke-width="1.6"/>
+<text x="854" y="242" font-size="13" fill="#222" stroke="#FDF5EC" stroke-width="5" paint-order="stroke"><tspan font-weight='700'>api</tspan> konteyneri · FastAPI + Uvicorn</text>
+<rect x="870" y="258" width="340" height="112" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="1040.0" y="288.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">REST API  :8000</text>
+<text x="1040.0" y="306.0" text-anchor="middle" font-size="11.5" fill="#333">POST /predict</text>
+<text x="1040.0" y="321.0" text-anchor="middle" font-size="11.5" fill="#333">GET /teams · /leagues · /models</text>
+<text x="1040.0" y="336.0" text-anchor="middle" font-size="11.5" fill="#333">GET /predictions · /benchmark</text>
+<text x="1040.0" y="351.0" text-anchor="middle" font-size="11.5" fill="#333">GET /matches/{id}/prediction</text>
+<rect x="870" y="440" width="340" height="62" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="1040.0" y="467.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Model önbelleği</text>
+<text x="1040.0" y="485.5" text-anchor="middle" font-size="11.5" fill="#333">joblib modeli bellekte (mtime kontrolü)</text>
+<path d="M1300,450 h80.0 l8,-10 h162.0 v66 h-250 z" fill="#F6F6F6" stroke="#444" stroke-width="1.3"/>
+<rect x="1300" y="444" width="250" height="62" rx="8" fill="none" stroke="none" stroke-width="1.3"/>
+<text x="1425.0" y="471.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">models/</text>
+<text x="1425.0" y="489.5" text-anchor="middle" font-size="11.5" fill="#333">*.joblib · paylaşılan klasör</text>
+<rect x="320" y="640" width="920" height="400" rx="12" fill="#F2F8F2" stroke="#9CC49C" stroke-width="1.6"/>
+<text x="334" y="662" font-size="13" fill="#222" stroke="#F2F8F2" stroke-width="5" paint-order="stroke"><tspan font-weight='700'>db</tspan> konteyneri · PostgreSQL 16 (iç port 5432, bilgisayardan 5434)</text>
+<rect x="350" y="700" width="260" height="92" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="480.0" y="727.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Ham tablolar (3NF)</text>
+<text x="480.0" y="745.5" text-anchor="middle" font-size="11.5" fill="#333">countries · leagues · teams</text>
+<text x="480.0" y="760.5" text-anchor="middle" font-size="11.5" fill="#333">team_attributes · matches</text>
+<text x="480.0" y="775.5" text-anchor="middle" font-size="11.5" fill="#333">25.979 maç</text>
+<rect x="660" y="700" width="260" height="92" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="790.0" y="727.5" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Özellik katmanı</text>
+<text x="790.0" y="745.5" text-anchor="middle" font-size="11.5" fill="#333">team_form: pencere fonksiyonları</text>
+<text x="790.0" y="760.5" text-anchor="middle" font-size="11.5" fill="#333">match_features: materialized view</text>
+<text x="790.0" y="775.5" text-anchor="middle" font-size="11.5" fill="#333">LATERAL join</text>
+<rect x="660" y="900" width="260" height="80" rx="8" fill="white" stroke="#444" stroke-width="1.3"/>
+<text x="790.0" y="929.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Doküman yapısı</text>
+<text x="790.0" y="947.0" text-anchor="middle" font-size="11.5" fill="#333">matches_doc (JSONB)</text>
+<text x="790.0" y="962.0" text-anchor="middle" font-size="11.5" fill="#333">GIN indeksi</text>
+<rect x="960" y="700" width="250" height="120" rx="8" fill="#FFF8EE" stroke="#444" stroke-width="1.3"/>
+<text x="1085.0" y="734.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">Model çıktıları</text>
+<text x="1085.0" y="752.0" text-anchor="middle" font-size="11.5" fill="#333">model_runs</text>
+<text x="1085.0" y="767.0" text-anchor="middle" font-size="11.5" fill="#333">predictions</text>
+<text x="1085.0" y="782.0" text-anchor="middle" font-size="11.5" fill="#333">fixture_predictions</text>
+<text x="1085.0" y="797.0" text-anchor="middle" font-size="11.5" fill="#333">benchmark_results</text>
+<path d="M1300,890 a125.0,10 0 0,1 250,0 v72 a125.0,10 0 0,1 -250,0 z" fill="#F6F6F6" stroke="#444" stroke-width="1.3"/>
+<path d="M1300,890 a125.0,10 0 0,0 250,0" fill="none" stroke="#444" stroke-width="1.3"/>
+<rect x="1300" y="888" width="250" height="84" rx="8" fill="none" stroke="none" stroke-width="1.3"/>
+<text x="1425.0" y="919.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111">pgdata</text>
+<text x="1425.0" y="937.0" text-anchor="middle" font-size="11.5" fill="#333">Docker volume</text>
+<text x="1425.0" y="952.0" text-anchor="middle" font-size="11.5" fill="#333">kalıcı veri</text>
+<path d="M590,144 V256" fill="none" stroke="#555555" stroke-width="1.8" marker-end="url(#mg)"/>
+<text x="600" y="172" text-anchor="start" font-size="11.5" font-weight="600" fill="#555555" stroke="white" stroke-width="4" paint-order="stroke">HTTP + WebSocket</text>
+<path d="M1050,144 V256" fill="none" stroke="#555555" stroke-width="1.8" marker-end="url(#mg)"/>
+<text x="1060" y="172" text-anchor="start" font-size="11.5" font-weight="600" fill="#555555" stroke="white" stroke-width="4" paint-order="stroke">HTTP / JSON (REST)</text>
+<path d="M770,289 H868" fill="none" stroke="#B5651D" stroke-width="1.8" marker-end="url(#mo)"/>
+<text x="819" y="310" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B5651D" stroke="white" stroke-width="4" paint-order="stroke">⑤ HTTP/JSON</text>
+<text x="819" y="324" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B5651D" stroke="white" stroke-width="4" paint-order="stroke">POST /predict</text>
+<path d="M260,368 H348" fill="none" stroke="#555555" stroke-width="1.8" marker-end="url(#mg)"/>
+<text x="304" y="360" text-anchor="middle" font-size="11.5" font-weight="600" fill="#555555" stroke="white" stroke-width="4" paint-order="stroke">① dosya</text>
+<path d="M350,400 H336 V746 H348" fill="none" stroke="#2F5597" stroke-width="1.8" marker-end="url(#mb)"/>
+<text x="342" y="600" text-anchor="start" font-size="11.5" font-weight="600" fill="#2F5597" stroke="white" stroke-width="4" paint-order="stroke">SQL INSERT</text>
+<path d="M610,746 H658" fill="none" stroke="#3B7D3B" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#mgr)"/>
+<text x="634" y="738" text-anchor="middle" font-size="11.5" font-weight="600" fill="#3B7D3B" stroke="white" stroke-width="4" paint-order="stroke">②</text>
+<path d="M480,792 V940 H658" fill="none" stroke="#3B7D3B" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#mgr)"/>
+<text x="490" y="930" text-anchor="start" font-size="11.5" font-weight="600" fill="#3B7D3B" stroke="white" stroke-width="4" paint-order="stroke">jsonb_build_object</text>
+<path d="M725,700 V416" fill="none" stroke="#2F5597" stroke-width="1.8" marker-end="url(#mb)"/>
+<text x="735" y="600" text-anchor="start" font-size="11.5" font-weight="600" fill="#2F5597" stroke="white" stroke-width="4" paint-order="stroke">③ SELECT</text>
+<text x="735" y="614" text-anchor="start" font-size="11.5" font-weight="600" fill="#2F5597" stroke="white" stroke-width="4" paint-order="stroke">özellikler</text>
+<path d="M770,395 H826 V620 H1085 V698" fill="none" stroke="#B5651D" stroke-width="1.8" marker-end="url(#mo)"/>
+<text x="1010" y="612" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B5651D" stroke="white" stroke-width="4" paint-order="stroke">④ metrikler + tahminler</text>
+<path d="M870,350 H812 V676 H790 V698" fill="none" stroke="#2F5597" stroke-width="1.8" marker-end="url(#mb)"/>
+<text x="818" y="585" text-anchor="start" font-size="11.5" font-weight="600" fill="#2F5597" stroke="white" stroke-width="4" paint-order="stroke">⑥ SQL:</text>
+<text x="818" y="599" text-anchor="start" font-size="11.5" font-weight="600" fill="#2F5597" stroke="white" stroke-width="4" paint-order="stroke">güncel form</text>
+<path d="M1210,300 H1226 V676 H1150 V698" fill="none" stroke="#B5651D" stroke-width="1.8" marker-end="url(#mo)"/>
+<text x="1236" y="580" text-anchor="start" font-size="11.5" font-weight="600" fill="#B5651D" stroke="white" stroke-width="4" paint-order="stroke">⑦ INSERT</text>
+<text x="1236" y="594" text-anchor="start" font-size="11.5" font-weight="600" fill="#B5651D" stroke="white" stroke-width="4" paint-order="stroke">fixture_predictions</text>
+<path d="M675,352 V211 H1425 V440" fill="none" stroke="#555555" stroke-width="1.8" marker-end="url(#mg)"/>
+<text x="1330" y="206" text-anchor="middle" font-size="11.5" font-weight="600" fill="#555555" stroke="white" stroke-width="4" paint-order="stroke">joblib.dump</text>
+<path d="M1300,471 H1212" fill="none" stroke="#555555" stroke-width="1.8" marker-end="url(#mg)"/>
+<text x="1256" y="462" text-anchor="middle" font-size="11.5" font-weight="600" fill="#555555" stroke="white" stroke-width="4" paint-order="stroke">joblib.load</text>
+<path d="M450,512 V676 H690 V698" fill="none" stroke="#555555" stroke-width="1.8" stroke-dasharray="2 4" marker-end="url(#mg)"/>
+<text x="460" y="600" text-anchor="start" font-size="11.5" font-weight="600" fill="#555555" stroke="white" stroke-width="4" paint-order="stroke">benchmark sorguları</text>
+<path d="M1240,926 H1298" fill="none" stroke="#555555" stroke-width="1.8" stroke-dasharray="2 4" marker-end="url(#mg)"/>
+<text x="1269" y="918" text-anchor="middle" font-size="11.5" font-weight="600" fill="#555555" stroke="white" stroke-width="4" paint-order="stroke">disk</text>
+<text x="30" y="430" font-size="13" font-weight="700" fill="#222">Açıklama</text>
+<line x1="30" y1="452" x2="70" y2="452" stroke="#555555" stroke-width="2"/>
+<text x="78" y="456" font-size="11.5" fill="#333">HTTP / dosya erişimi</text>
+<line x1="30" y1="474" x2="70" y2="474" stroke="#2F5597" stroke-width="2"/>
+<text x="78" y="478" font-size="11.5" fill="#333">SQL (psycopg2, TCP)</text>
+<line x1="30" y1="496" x2="70" y2="496" stroke="#B5651D" stroke-width="2"/>
+<text x="78" y="500" font-size="11.5" fill="#333">model çıktısı / tahmin</text>
+<line x1="30" y1="518" x2="70" y2="518" stroke="#3B7D3B" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="78" y="522" font-size="11.5" fill="#333">DB içi dönüşüm</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxZDIwMjNjMC01NmNmLTQ0Y2UtOTNhYy1kMjcwZTU0NTk0ZDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEQlNb6zuhVxSBSINmV1KzIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ODIzMzlmMy1iYzI1LTRjNmQtYmZhYi05N2ExMDE0MDc1OWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNovuCiqQEg9cAR7lgZGC6K7QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHLDNUV9P5sOE8dKyJ93xIWxCpe515zq/jfaVv/PyQmqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaItw4UGK7ZkHSr4hHHUNE64AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGFW2hkhatPoc0cjMImjK+uijgtz7mpaq4EagPbE/wuPZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTtyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFkMjAyM2MwLTU2Y2YtNDRjZS05M2FjLWQyNzBlNTQ1OTRkMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE2MTk1ZDYyLTcxNjUtNDMwNS04MDMwLWY4ODNkYmZlNjM0ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAcsM1RX0/mw4Tx0rIn3fEhbEKl7nXnOr+N9pW/8/JCaqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggFRqppdKzLPRJSRebdjYveM0OXuUrmwLy8/8nA53MAaGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggpngCVrkdl8m+LgtTGFQE6L8QkOk3Gx5JDsVJQ8m/9ip0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQMWMOHDb8A82HngMsUITDZRpgRnJCc5Qf6yvs56ePzd1UUQXo3CbZK1BueQpA3uLGm4zHtlf20y8GhDRgu1EFcY=</c2pa:manifest></metadata></svg>

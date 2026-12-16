@@ -10,6 +10,10 @@ işlenme süreleri ölçülür.
 
 ## Mimari
 
+![Sistem mimarisi](docs/architecture.png)
+
+Özet görünüm:
+
 ```
                   ┌──────────────── Docker Compose (tek makine) ────────────────┐
                   │                                                              │
@@ -100,6 +104,11 @@ curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" \
 | `src/app.py` | Streamlit arayüzü |
 
 ## Veritabanı tasarımı
+
+![ER diyagramı](docs/er_diagram.png)
+
+![Özellik hattı](docs/feature_pipeline.png)
+
 - **Ham veri (3NF):** `countries` → `leagues` → `matches` ← `teams` → `team_attributes`.
   `matches.result`, skordan türetilen bir *generated column*'dır (H/D/A).
 - **Özellik katmanı:** `team_match_long` her maçı iki takım satırına açar. `team_form`, maçtan
