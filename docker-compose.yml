@@ -1,0 +1,56 @@
+services:
+  # PostgreSQL veritabanı
+  db:
+    image: postgres:16
+    container_name: football_db
+    command: postgres -c timezone=Europe/Istanbul
+    environment:
+      POSTGRES_USER: football
+      POSTGRES_PASSWORD: football123
+      POSTGRES_DB: football
+    ports:
+      - "5434:5432"          # bilgisayardan erişim için (ör. DBeaver, psql)
+    volumes:
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U football -d football"]
+      interval: 5s
+      retries: 10
+
+  # Python uygulaması: veri aktarımı, model eğitimi ve Streamlit arayüzü
+  app:
+    build: .
+    container_name: football_app
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Konteynerler arası ağda veritabanına servis adıyla (db) bağlanılır
+      DATABASE_URL: postgresql+psycopg2://football:football123@db:5432/football
+      TZ: Europe/Istanbul
+      API_URL: http://api:8000   # Streamlit tahminleri API üzerinden ister
+    volumes:
+      - ./:/app                # kod, veri ve eğitilen modeller bilgisayarla paylaşılır
+    ports:
+      - "8501:8501"
+    command: streamlit run src/app.py --server.address=0.0.0.0 --server.port=8501
+
+  # REST API katmanı (FastAPI): tahmin ve veri uç noktaları
+  api:
+    build: .
+    container_name: football_api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://football:football123@db:5432/football
+      TZ: Europe/Istanbul
+    volumes:
+      - ./:/app
+    ports:
+      - "8000:8000"            # Swagger dokümantasyonu: http://localhost:8000/docs
+    command: uvicorn api:app --app-dir src --host 0.0.0.0 --port 8000
+
+volumes:
+  pgdata:
