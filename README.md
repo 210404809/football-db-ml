@@ -8,6 +8,13 @@ yazılır**, sonuçlar REST API ve web arayüzü üzerinden sunulur. Model, bahi
 favorisiyle karşılaştırılır. Ayrıca aynı verinin ilişkisel ve JSONB doküman yapısında
 işlenme süreleri ölçülür.
 
+## Bağlantılar
+
+- 📝 **Medium yazısı:** [Veritabanı Sadece Bir Depo Değil: PostgreSQL ve Makine Öğrenmesiyle Futbol Maç Sonucu Tahmini](https://medium.com/@210404809/veritaban%C4%B1-sadece-bir-depo-de%C4%9Fil-postgresql-ve-makine-%C3%B6%C4%9Frenmesiyle-futbol-ma%C3%A7-sonucu-tahmini-20963601167d)
+- 🎬 **Demo videosu:** [youtu.be/oqw0OhAx700](https://youtu.be/oqw0OhAx700)
+
+*Veritabanı Yönetim Sistemleri dersi dönem projesi · Mert Yetim · 210404809*
+
 ## Mimari
 
 ![Sistem mimarisi](docs/architecture.png)

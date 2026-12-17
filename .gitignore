@@ -6,3 +6,5 @@ data/*.zip
 models/*.joblib
 .idea/
 .vscode/
+video_parcalari/
+*.mp4
